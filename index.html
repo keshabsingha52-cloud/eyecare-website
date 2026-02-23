@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClearVision Eyecare | Your Eyes, Our Priority</title>
+    <meta name="description" content="ClearVision Eyecare provides expert eye health information, tips, and professional guidance to keep your vision crisp and healthy.">
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="nav-overlay" class="nav-overlay"></div>
+    
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo" onclick="navigateTo('home')">
+                <i class="fa-solid fa-eye"></i> ClearVision
+            </a>
+            <button class="menu-toggle" id="menu-toggle"><i class="fa-solid fa-bars"></i></button>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" onclick="navigateTo('home')">Home</a></li>
+                    <li><a href="#about" class="nav-link" onclick="navigateTo('about')">About Us</a></li>
+                    <li><a href="#blogs" class="nav-link" onclick="navigateTo('blogs')">Blogs</a></li>
+                    <li><a href="#contact" class="nav-link" onclick="navigateTo('contact')">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        
+        <!-- HOME SECTION -->
+        <section id="home" class="page-section active">
+            <div class="hero">
+                <div class="hero-bg"></div>
+                <div class="container hero-content">
+                    <div class="hero-text">
+                        <h1>See the World<br><span>Clearly</span></h1>
+                        <p>Your vision is precious. Explore expert advice, comprehensive eye care tips, and the latest news in optometry to preserve your sight for life.</p>
+                        <div class="hero-actions">
+                            <button class="btn btn-primary" onclick="navigateTo('blogs')">Read Our Blogs <i class="fa-solid fa-arrow-right"></i></button>
+                            <button class="btn btn-secondary" onclick="navigateTo('contact')">Get in Touch</button>
+                        </div>
+                    </div>
+                    <div class="hero-image-wrapper">
+                        <!-- We will style a glassmorphism card here -->
+                        <div class="glass-card stat-card">
+                            <div class="stat-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                            <div class="stat-info">
+                                <h3>Expert Care</h3>
+                                <p>Certified Ophthalmologists</p>
+                            </div>
+                        </div>
+                        <div class="glass-card stat-card stat-card-2">
+                            <div class="stat-icon"><i class="fa-solid fa-book-medical"></i></div>
+                            <div class="stat-info">
+                                <h3>500+ Articles</h3>
+                                <p>On Eye Health & Nutrition</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="features-section container">
+                <div class="section-header">
+                    <h2>Our Focus Areas</h2>
+                    <p>Comprehensive knowledge for all your eye care needs</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fa-solid fa-glasses feature-icon"></i>
+                        <h3>Vision Correction</h3>
+                        <p>Learn about glasses, contacts, and latest surgical options like LASIK.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fa-solid fa-carrot feature-icon"></i>
+                        <h3>Eye Nutrition</h3>
+                        <p>Discover which foods help maintain crystalline vision and prevent degeneration.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fa-solid fa-child feature-icon"></i>
+                        <h3>Pediatric Eyecare</h3>
+                        <p>Protecting children's developing eyes in the digital screening age.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT US SECTION -->
+        <section id="about" class="page-section">
+            <div class="page-header about-header">
+                <div class="container">
+                    <h1>About ClearVision</h1>
+                    <p>Dedicated to educating and empowering individuals about eye health.</p>
+                </div>
+            </div>
+            <div class="container fade-in">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>Our Mission</h2>
+                        <p>At ClearVision, we believe that informed patients make the best decisions for their health. Our mission is to demystify complex medical jargon and provide accessible, accurate, and actionable information regarding eye care.</p>
+                        
+                        <h2>Why Trust Us?</h2>
+                        <p>Our content is curated by a board of certified optometrists and ophthalmologists. With decades of combined clinical experience, we bridge the gap between medical professionals and the public.</p>
+                        
+                        <ul class="about-list">
+                            <li><i class="fa-solid fa-check-circle"></i> Medically Reviewed Articles</li>
+                            <li><i class="fa-solid fa-check-circle"></i> Up-to-date Research</li>
+                            <li><i class="fa-solid fa-check-circle"></i> Practical Daily Tips</li>
+                            <li><i class="fa-solid fa-check-circle"></i> Community Support</li>
+                        </ul>
+                    </div>
+                    <div class="about-image">
+                        <div class="about-image-inner">
+                            <i class="fa-solid fa-eye-dropper large-icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOGS SECTION -->
+        <section id="blogs" class="page-section">
+            <div class="page-header blog-header">
+                <div class="container">
+                    <h1>Our Eye Care Blog</h1>
+                    <p>Insights, tips, and news for maintaining perfect vision</p>
+                </div>
+            </div>
+            <div class="container blog-container">
+                <div class="blog-sidebar">
+                    <div class="sidebar-widget">
+                        <h3>Categories</h3>
+                        <ul id="category-list" class="category-list">
+                            <li><button class="cat-btn active" data-category="all">All Articles <span class="badge">12</span></button></li>
+                            <li><button class="cat-btn" data-category="eye-health">Eye Health <span class="badge">4</span></button></li>
+                            <li><button class="cat-btn" data-category="nutrition">Nutrition & Diet <span class="badge">3</span></button></li>
+                            <li><button class="cat-btn" data-category="digital-strain">Digital Eye Strain <span class="badge">3</span></button></li>
+                            <li><button class="cat-btn" data-category="kids">Kids Vision <span class="badge">2</span></button></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="blog-grid" id="blog-grid">
+                    <!-- Blog posts will be populated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT US SECTION -->
+        <section id="contact" class="page-section">
+            <div class="page-header contact-header">
+                <div class="container">
+                    <h1>Contact Us</h1>
+                    <p>Have questions about eye care? We're here to help.</p>
+                </div>
+            </div>
+            <div class="container contact-container fade-in">
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>Feel free to reach out for general inquiries, article requests, or partnership opportunities.</p>
+                    
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Our Address</h4>
+                            <p>123 Visionary Way, Optic City, OC 90210</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>hello@clearvision-info.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper glass-panel">
+                    <h3>Send a Message</h3>
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject">
+                                <option value="general">General Inquiry</option>
+                                <option value="feedback">Website Feedback</option>
+                                <option value="article">Suggest an Article</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="How can we help you?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo text-white">
+                    <i class="fa-solid fa-eye"></i> ClearVision
+                </a>
+                <p>Empowering you with the knowledge to maintain crystal clear vision for a lifetime.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#" onclick="navigateTo('home')">Home</a></li>
+                    <li><a href="#" onclick="navigateTo('about')">About Us</a></li>
+                    <li><a href="#" onclick="navigateTo('blogs')">Blogs</a></li>
+                    <li><a href="#" onclick="navigateTo('contact')">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Medical Disclaimer</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ClearVision Eyecare Info. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
